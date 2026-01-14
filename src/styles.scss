@@ -1,1 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
+// استيراد Bootstrap بالكامل
+@use "bootstrap/scss/bootstrap";
+
+// استيراد الأيقونات
+@import "bootstrap-icons/font/bootstrap-icons.css";
